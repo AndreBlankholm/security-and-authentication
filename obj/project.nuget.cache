@@ -1,10 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "v3SQ2k/R7DA=",
+  "dgSpecHash": "US7vvjECooc=",
   "success": true,
   "projectFilePath": "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\security-and-authentication.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.identity.ui\\11.0.1\\microsoft.aspnetcore.identity.ui.11.0.1.nupkg.sha512"
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.16\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.identity.ui\\10.0.16\\microsoft.aspnetcore.identity.ui.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.16\\microsoft.entityframeworkcore.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.16\\microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.16\\microsoft.entityframeworkcore.analyzers.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.16\\microsoft.entityframeworkcore.inmemory.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.16\\microsoft.entityframeworkcore.relational.10.0.16.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.extensions.fileproviders.embedded\\10.0.16\\microsoft.extensions.fileproviders.embedded.10.0.16.nupkg.sha512"
   ],
   "logs": []
 }
