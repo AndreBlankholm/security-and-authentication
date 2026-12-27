@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ablan\\Documents\\security-and-authentication\\security-and-authentication.csproj": {}
+    "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\security-and-authentication.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ablan\\Documents\\security-and-authentication\\security-and-authentication.csproj": {
+    "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\security-and-authentication.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ablan\\Documents\\security-and-authentication\\security-and-authentication.csproj",
+        "projectUniqueName": "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\security-and-authentication.csproj",
         "projectName": "security-and-authentication",
-        "projectPath": "C:\\Users\\ablan\\Documents\\security-and-authentication\\security-and-authentication.csproj",
+        "projectPath": "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\security-and-authentication.csproj",
         "packagesPath": "C:\\Users\\ablan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ablan\\Documents\\security-and-authentication\\obj\\",
+        "outputPath": "C:\\Users\\ablan\\Documents\\Repos_online\\security-and-authentication\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
