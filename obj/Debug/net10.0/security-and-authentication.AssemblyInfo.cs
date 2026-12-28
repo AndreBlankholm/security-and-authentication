@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("security-and-authentication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+142c618986951698cba4b1d9d7950e9163f0a197")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24a6c774d49519d45757f62eb9ee61078fb508d1")]
 [assembly: System.Reflection.AssemblyProductAttribute("security-and-authentication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("security-and-authentication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
